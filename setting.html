@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Settings Page</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif;}
+body{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#e9e3f0;
+}
+.settings-box{
+  width:400px;
+  padding:30px;
+  background:#ffffff;
+  border-radius:15px;
+  box-shadow:0 5px 20px rgba(0,0,0,0.2);
+}
+.settings-box h1{
+  text-align:center;
+  margin-bottom:20px;
+  color:#4a148c;
+}
+.option{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 0;
+  border-bottom:1px solid #ddd;
+}
+.option:last-child{
+  border-bottom:none;
+}
+.option label{
+  color:#333;
+  font-size:16px;
+}
+.switch{
+  position:relative;
+  width:50px;
+  height:26px;
+}
+.switch input{
+  opacity:0;
+  width:0;
+  height:0;
+}
+.slider{
+  position:absolute;
+  cursor:pointer;
+  top:0;
+  left:0;
+  right:0;
+  bottom:0;
+  background:#ccc;
+  border-radius:34px;
+  transition:0.3s;
+}
+.slider:before{
+  position:absolute;
+  content:"";
+  height:20px;
+  width:20px;
+  left:3px;
+  bottom:3px;
+  background:white;
+  border-radius:50%;
+  transition:0.3s;
+}
+input:checked + .slider{
+  background:#6a1b9a;
+}
+input:checked + .slider:before{
+  transform:translateX(24px);
+}
+button{
+  width:100%;
+  margin-top:20px;
+  padding:15px;
+  border:none;
+  border-radius:10px;
+  background:#6a1b9a;
+  color:white;
+  font-size:16px;
+  cursor:pointer;
+  transition:0.3s;
+}
+button:hover{
+  background:#4a0e6a;
+}
+</style>
+</head>
+<body>
+  <div class="settings-box">
+    <h1>Settings</h1>
+
+    <div class="option">
+      <label for="notifications">Notifications</label>
+      <label class="switch">
+        <input type="checkbox" id="notifications" checked>
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="option">
+      <label for="darkmode">Dark Mode</label>
+      <label class="switch">
+        <input type="checkbox" id="darkmode">
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="option">
+      <label for="privacy">Privacy</label>
+      <label class="switch">
+        <input type="checkbox" id="privacy" checked>
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <button type="button">Save Settings</button>
+  </div>
+</body>
+</html>

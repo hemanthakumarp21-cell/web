@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    text-align: center;
+    color: white;
+    overflow-x: hidden;
+    padding: 20px;
+}
+
+/* Background Video */
+.bg-video{
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    min-width: 100%;
+    min-height: 100%;
+    z-index: -1;
+    object-fit: cover;
+}
+
+/* Headings */
+h2{
+    margin-top: 30px;
+    margin-bottom: 15px;
+    background: rgba(0,0,0,0.6);
+    display: inline-block;
+    padding: 10px 25px;
+    border-radius: 20px;
+    color: #00ffcc;
+    box-shadow: 0 0 15px #00ffcc;
+}
+
+/* List Box */
+ul, ol{
+    width: 350px;
+    margin: 20px auto;
+    padding: 20px;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    box-shadow: 0 0 15px rgba(255,255,255,0.5);
+}
+
+/* List Items */
+li{
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 10px;
+    transition: 0.3s;
+    font-size: 18px;
+}
+
+/* Hover Effect */
+li:hover{
+    background: rgba(255,255,255,0.3);
+    transform: scale(1.05);
+}
+
+/* Button */
+button{
+    margin-top: 20px;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(to right, #ff00cc, #3333ff);
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover{
+    transform: scale(1.1);
+    box-shadow: 0 0 15px white;
+}

@@ -1,0 +1,32 @@
+body {
+    background-image: url(image.jpeg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+h1 {
+    color: rgb(255, 0, 157);
+    font-weight: 200;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+p{
+    color: #16d857;
+    font-size: 18px;
+    line-height: 1.6;
+}
+strong{
+    color: #521b72;
+    font-size: larger;
+    margin-bottom: 0cap;
+}
+h2 {
+    color: rgb(80, 255, 182);
+    font-weight: 400;
+}
+
+h3 {
+    color: rgb(135, 222, 196);
+    font-size: medium;
+    margin-bottom: 0;
+}

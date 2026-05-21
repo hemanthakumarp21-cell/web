@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 2</title>
+    <style>
+        :root {
+            --bg: #0f172a;
+            --surface: #111827;
+            --text: #e2e8f0;
+            --muted: #94a3b8;
+            --accent: #38bdf8;
+            --accent-hover: #0ea5e9;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #050816, #0f172a);
+            color: var(--text);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .page {
+            width: min(100%, 620px);
+            padding: 32px;
+            background: rgba(15, 23, 42, 0.95);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 24px;
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .page::before {
+            content: '';
+            position: absolute;
+            width: 240px;
+            height: 240px;
+            top: -80px;
+            right: -80px;
+            background: radial-gradient(circle, rgba(56, 189, 248, 0.25), transparent 65%);
+            pointer-events: none;
+        }
+
+        .page h1 {
+            margin-bottom: 16px;
+            font-size: clamp(2rem, 2.5vw, 2.75rem);
+            color: #ffffff;
+        }
+
+        .page p {
+            color: var(--muted);
+            line-height: 1.8;
+            margin-bottom: 28px;
+            font-size: 1rem;
+        }
+
+        .page ul {
+            list-style: none;
+            margin-bottom: 30px;
+        }
+
+        .page li {
+            margin-bottom: 12px;
+            padding-left: 18px;
+            position: relative;
+            color: var(--text);
+        }
+
+        .page li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: var(--accent);
+        }
+
+        .page a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 14px 24px;
+            border-radius: 999px;
+            background: linear-gradient(135deg, var(--accent), #818cf8);
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .page a:hover {
+            transform: translateY(-2px);
+            background: linear-gradient(135deg, var(--accent-hover), #8b5cf6);
+            box-shadow: 0 14px 30px rgba(56, 189, 248, 0.22);
+        }
+
+        @media (max-width: 600px) {
+            .page {
+                padding: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <h1>Task 2</h1>
+        <p>This page is ready for your second HTML/CSS task. Replace the placeholder content with your project details, images, or links.</p>
+        <ul>
+            <li>Modern dark interface with clean typography</li>
+            <li>Responsive spacing for mobile devices</li>
+            <li>Ready for additional content blocks or cards</li>
+        </ul>
+        <a href="overview.html">Back to Overview</a>
+    </div>
+</body>
+</html>

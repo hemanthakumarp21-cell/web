@@ -1,0 +1,193 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Task UI Design</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+    color:white;
+    padding:30px 15px;
+}
+
+/* HEADER */
+
+.header{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.header h1{
+    font-size:45px;
+    /* fallback color */
+    color: #ffffff;
+
+    /* gradient text when supported */
+    @supports (-webkit-background-clip: text) or (background-clip: text) {
+        background: linear-gradient(to right,#38bdf8,#8b5cf6);
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+        color: transparent;
+    }
+}
+
+/* GRID */
+
+.tasks{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+/* CARD (MOVING ONLY THIS BOX) */
+
+.card{
+    background:rgba(255,255,255,0.08);
+    padding:25px;
+    border-radius:20px;
+    text-align:center;
+    border:1px solid rgba(255,255,255,0.1);
+    transition:0.3s;
+    -webkit-animation: float 4s ease-in-out infinite;
+    animation: float 4s ease-in-out infinite;
+    -webkit-animation-fill-mode: both;
+    animation-fill-mode: both;
+    will-change: transform;
+}
+
+/* hover effect */
+.card:hover{
+    transform:scale(1.05);
+    border-color:#38bdf8;
+    box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* floating animation */
+@keyframes float{
+    0%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-12px);
+    }
+    100%{
+        transform:translateY(0);
+    }
+}
+
+@-webkit-keyframes float{
+    0%{ -webkit-transform: translateY(0); transform: translateY(0); }
+    50%{ -webkit-transform: translateY(-12px); transform: translateY(-12px); }
+    100%{ -webkit-transform: translateY(0); transform: translateY(0); }
+}
+
+/* different delay for each box */
+.card:nth-child(2){ animation-delay:0.2s; }
+.card:nth-child(3){ animation-delay:0.4s; }
+.card:nth-child(4){ animation-delay:0.6s; }
+.card:nth-child(5){ animation-delay:0.8s; }
+.card:nth-child(6){ animation-delay:1s; }
+
+.card h2{
+    margin-bottom:15px;
+}
+
+.card a{
+    display:inline-block;
+    margin-top:10px;
+    padding:10px 20px;
+    border-radius:30px;
+    text-decoration:none;
+    background:linear-gradient(135deg,#38bdf8,#8b5cf6);
+    color:white;
+    font-weight:600;
+}
+
+footer{
+    text-align:center;
+    margin-top:40px;
+    color:#94a3b8;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    <h1>Task UI Design</h1>
+</div>
+
+<div class="tasks">
+
+    <div class="card">
+        <h2>Task 1</h2>
+        <a href="task1.html">Open</a>
+    </div>
+
+    <div class="card">
+        <h2>Task 2</h2>
+        <a href="task2.html">Open</a>
+    </div>
+
+    <div class="card">
+        <h2>Task 3</h2>
+        <a href="task3.html">Open</a>
+    </div>
+
+    <div class="card">
+        <h2>Task 4</h2>
+        <a href="task4.html">Open</a>
+    </div>
+
+    <div class="card">
+        <h2>Task 5</h2>
+        <a href="task5.html">Open</a>
+    </div>
+
+    <div class="card">
+        <h2>Task 6</h2>
+        <a href="task6.html">Open</a>
+    </div>
+
+    <div class="card">
+        <h2>Task 7</h2>
+        <a href="task7.html">Open</a>
+    </div>
+
+    <div class="card">
+        <h2>Task 8</h2>
+        <a href="task8.html">Open</a>
+    </div>
+
+    <div class="card">
+        <h2>Task 9</h2>
+        <a href="task9.html">Open</a>
+    </div>
+
+    <div class="card">
+        <h2>Task 10</h2>
+        <a href="task10.html">Open</a>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Task UI Design
+</footer>
+
+</body>
+</html>
